@@ -1,1 +1,1 @@
-Welcome to the compass wiki!
+More details about how to contribute coming soon!
